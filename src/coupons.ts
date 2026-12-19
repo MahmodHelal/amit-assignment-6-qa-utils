@@ -11,7 +11,11 @@ const COUPONS: Record<string, Coupon> = {
 };
 
 export function applyCoupon(total: number, code: string): number {
-  const coupon = COUPONS[code];
+  const normalizedCode = code.trim().toUpperCase();
+  const coupon = COUPONS[normalizedCode];
+  if (!coupon) {
+    throw new Error(`applyCoupon failed: expected SAVE10, SAVE20 or WELCOME50 but received ${JSON.stringify(code)}`);
+  }
   if (coupon.kind === 'percent') {
     return Math.round(total * (100 - coupon.value)) / 100;
   }
