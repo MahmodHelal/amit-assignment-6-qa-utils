@@ -1,0 +1,117 @@
+[
+  {
+    "id": "MF-01",
+    "startUtc": "2027-01-01T10:14:33.013960+00:00",
+    "endUtc": "2027-01-01T10:14:36.072940+00:00",
+    "command": [
+      "C:\\Program Files\\WindowsApps\\OpenAI.CodexPrimaryRuntime.v26-1130-87-0_26.1130.87.0_x64__3k8sg7r9htsxt\\dependencies\\node\\bin\\node.exe",
+      "node_modules/vitest/vitest.mjs",
+      "run",
+      "tests/regression.test.ts",
+      "--maxWorkers=1"
+    ],
+    "exit": 1,
+    "predictedFailure": "Surrounding spaces are ignored",
+    "actualFailures": [
+      "FAIL  tests/regression.test.ts > R1 coupon input regression > Surrounding spaces are ignored when looking up a coupon"
+    ],
+    "stdout": "\n RUN  v3.2.7 E:/Codex Chats/2026-12-09/https-omni-amit-learning-com-qualifications/work/assignment-6/qa-utils-broken-starter\n\n \u276f tests/regression.test.ts (13 tests | 1 failed) 165ms\n   \u2713 R1 coupon input regression > A lowercase SAVE10 code discounts the total by ten percent 1ms\n   \u00d7 R1 coupon input regression > Surrounding spaces are ignored when looking up a coupon 3ms\n     \u2192 applyCoupon failed: expected SAVE10, SAVE20 or WELCOME50 but received \" SAVE20 \"\n   \u2713 R1 coupon input regression > An unknown coupon throws an Error with useful diagnostic context 1ms\n   \u2713 R1 coupon input regression > WELCOME50 is clamped to zero when the total is below fifty 0ms\n   \u2713 R2 bulk discount boundary regression > A quantity of 1 receives a bulk discount of 0 percent 0ms\n   \u2713 R2 bulk discount boundary regression > A quantity of 9 receives a bulk discount of 0 percent 0ms\n   \u2713 R2 bulk discount boundary regression > A quantity of 10 receives a bulk discount of 5 percent 0ms\n   \u2713 R2 bulk discount boundary regression > A quantity of 49 receives a bulk discount of 5 percent 0ms\n   \u2713 R2 bulk discount boundary regression > A quantity of 50 receives a bulk discount of 10 percent 0ms\n   \u2713 R2 bulk discount boundary regression > A quantity below one throws a RangeError 0ms\n   \u2713 R3 asynchronous label regression > The P-100 label resolves to the numeric price instead of a Promise string 55ms\n   \u2713 R3 asynchronous label regression > The P-200 label uses that product price rather than a hardcoded amount 51ms\n   \u2713 R3 asynchronous label regression > An unknown product rejects the asynchronous label request 53ms\n\n Test Files  1 failed (1)\n      Tests  1 failed | 12 passed (13)\n   Start at  12:14:34\n   Duration  1.12s (transform 106ms, setup 0ms, collect 137ms, tests 165ms, environment 0ms, prepare 533ms)\n\n",
+    "stderr": "\n\u23af\u23af\u23af\u23af\u23af\u23af\u23af Failed Tests 1 \u23af\u23af\u23af\u23af\u23af\u23af\u23af\n\n FAIL  tests/regression.test.ts > R1 coupon input regression > Surrounding spaces are ignored when looking up a coupon\nError: applyCoupon failed: expected SAVE10, SAVE20 or WELCOME50 but received \" SAVE20 \"\n \u276f applyCoupon src/coupons.ts:17:11\n     15|   const coupon = COUPONS[normalizedCode];\n     16|   if (!coupon) {\n     17|     throw new Error(`applyCoupon failed: expected SAVE10, SAVE20 or WE\u2026\n       |           ^\n     18|   }\n     19|   if (coupon.kind === 'percent') {\n \u276f tests/regression.test.ts:11:12\n\n\u23af\u23af\u23af\u23af\u23af\u23af\u23af\u23af\u23af\u23af\u23af\u23af\u23af\u23af\u23af\u23af\u23af\u23af\u23af\u23af\u23af\u23af\u23af\u23af[1/1]\u23af\n\n",
+    "restoredWith": "git restore --source=HEAD -- src/coupons.ts"
+  },
+  {
+    "id": "MF-02",
+    "startUtc": "2027-01-01T10:14:36.163435+00:00",
+    "endUtc": "2027-01-01T10:14:37.852533+00:00",
+    "command": [
+      "C:\\Program Files\\WindowsApps\\OpenAI.CodexPrimaryRuntime.v26-1130-87-0_26.1130.87.0_x64__3k8sg7r9htsxt\\dependencies\\node\\bin\\node.exe",
+      "node_modules/vitest/vitest.mjs",
+      "run",
+      "tests/regression.test.ts",
+      "--maxWorkers=1"
+    ],
+    "exit": 1,
+    "predictedFailure": "A lowercase SAVE10 code",
+    "actualFailures": [
+      "FAIL  tests/regression.test.ts > R1 coupon input regression > A lowercase SAVE10 code discounts the total by ten percent"
+    ],
+    "stdout": "\n RUN  v3.2.7 E:/Codex Chats/2026-12-09/https-omni-amit-learning-com-qualifications/work/assignment-6/qa-utils-broken-starter\n\n \u276f tests/regression.test.ts (13 tests | 1 failed) 170ms\n   \u00d7 R1 coupon input regression > A lowercase SAVE10 code discounts the total by ten percent 4ms\n     \u2192 applyCoupon failed: expected SAVE10, SAVE20 or WELCOME50 but received \"save10\"\n   \u2713 R1 coupon input regression > Surrounding spaces are ignored when looking up a coupon 0ms\n   \u2713 R1 coupon input regression > An unknown coupon throws an Error with useful diagnostic context 1ms\n   \u2713 R1 coupon input regression > WELCOME50 is clamped to zero when the total is below fifty 0ms\n   \u2713 R2 bulk discount boundary regression > A quantity of 1 receives a bulk discount of 0 percent 0ms\n   \u2713 R2 bulk discount boundary regression > A quantity of 9 receives a bulk discount of 0 percent 0ms\n   \u2713 R2 bulk discount boundary regression > A quantity of 10 receives a bulk discount of 5 percent 0ms\n   \u2713 R2 bulk discount boundary regression > A quantity of 49 receives a bulk discount of 5 percent 0ms\n   \u2713 R2 bulk discount boundary regression > A quantity of 50 receives a bulk discount of 10 percent 0ms\n   \u2713 R2 bulk discount boundary regression > A quantity below one throws a RangeError 0ms\n   \u2713 R3 asynchronous label regression > The P-100 label resolves to the numeric price instead of a Promise string 60ms\n   \u2713 R3 asynchronous label regression > The P-200 label uses that product price rather than a hardcoded amount 51ms\n   \u2713 R3 asynchronous label regression > An unknown product rejects the asynchronous label request 51ms\n\n Test Files  1 failed (1)\n      Tests  1 failed | 12 passed (13)\n   Start at  12:14:36\n   Duration  754ms (transform 75ms, setup 0ms, collect 107ms, tests 170ms, environment 0ms, prepare 203ms)\n\n",
+    "stderr": "\n\u23af\u23af\u23af\u23af\u23af\u23af\u23af Failed Tests 1 \u23af\u23af\u23af\u23af\u23af\u23af\u23af\n\n FAIL  tests/regression.test.ts > R1 coupon input regression > A lowercase SAVE10 code discounts the total by ten percent\nError: applyCoupon failed: expected SAVE10, SAVE20 or WELCOME50 but received \"save10\"\n \u276f applyCoupon src/coupons.ts:17:11\n     15|   const coupon = COUPONS[normalizedCode];\n     16|   if (!coupon) {\n     17|     throw new Error(`applyCoupon failed: expected SAVE10, SAVE20 or WE\u2026\n       |           ^\n     18|   }\n     19|   if (coupon.kind === 'percent') {\n \u276f tests/regression.test.ts:8:12\n\n\u23af\u23af\u23af\u23af\u23af\u23af\u23af\u23af\u23af\u23af\u23af\u23af\u23af\u23af\u23af\u23af\u23af\u23af\u23af\u23af\u23af\u23af\u23af\u23af[1/1]\u23af\n\n",
+    "restoredWith": "git restore --source=HEAD -- src/coupons.ts"
+  },
+  {
+    "id": "MF-03",
+    "startUtc": "2027-01-01T10:14:37.912477+00:00",
+    "endUtc": "2027-01-01T10:14:39.586777+00:00",
+    "command": [
+      "C:\\Program Files\\WindowsApps\\OpenAI.CodexPrimaryRuntime.v26-1130-87-0_26.1130.87.0_x64__3k8sg7r9htsxt\\dependencies\\node\\bin\\node.exe",
+      "node_modules/vitest/vitest.mjs",
+      "run",
+      "tests/regression.test.ts",
+      "--maxWorkers=1"
+    ],
+    "exit": 1,
+    "predictedFailure": "A quantity of 10 receives",
+    "actualFailures": [
+      "FAIL  tests/regression.test.ts > R2 bulk discount boundary regression > A quantity of 10 receives a bulk discount of 5 percent"
+    ],
+    "stdout": "\n RUN  v3.2.7 E:/Codex Chats/2026-12-09/https-omni-amit-learning-com-qualifications/work/assignment-6/qa-utils-broken-starter\n\n \u276f tests/regression.test.ts (13 tests | 1 failed) 187ms\n   \u2713 R1 coupon input regression > A lowercase SAVE10 code discounts the total by ten percent 2ms\n   \u2713 R1 coupon input regression > Surrounding spaces are ignored when looking up a coupon 0ms\n   \u2713 R1 coupon input regression > An unknown coupon throws an Error with useful diagnostic context 1ms\n   \u2713 R1 coupon input regression > WELCOME50 is clamped to zero when the total is below fifty 0ms\n   \u2713 R2 bulk discount boundary regression > A quantity of 1 receives a bulk discount of 0 percent 0ms\n   \u2713 R2 bulk discount boundary regression > A quantity of 9 receives a bulk discount of 0 percent 0ms\n   \u00d7 R2 bulk discount boundary regression > A quantity of 10 receives a bulk discount of 5 percent 6ms\n     \u2192 expected +0 to be 5 // Object.is equality\n   \u2713 R2 bulk discount boundary regression > A quantity of 49 receives a bulk discount of 5 percent 0ms\n   \u2713 R2 bulk discount boundary regression > A quantity of 50 receives a bulk discount of 10 percent 0ms\n   \u2713 R2 bulk discount boundary regression > A quantity below one throws a RangeError 0ms\n   \u2713 R3 asynchronous label regression > The P-100 label resolves to the numeric price instead of a Promise string 50ms\n   \u2713 R3 asynchronous label regression > The P-200 label uses that product price rather than a hardcoded amount 65ms\n   \u2713 R3 asynchronous label regression > An unknown product rejects the asynchronous label request 61ms\n\n Test Files  1 failed (1)\n      Tests  1 failed | 12 passed (13)\n   Start at  12:14:38\n   Duration  729ms (transform 84ms, setup 0ms, collect 117ms, tests 187ms, environment 0ms, prepare 184ms)\n\n",
+    "stderr": "\n\u23af\u23af\u23af\u23af\u23af\u23af\u23af Failed Tests 1 \u23af\u23af\u23af\u23af\u23af\u23af\u23af\n\n FAIL  tests/regression.test.ts > R2 bulk discount boundary regression > A quantity of 10 receives a bulk discount of 5 percent\nAssertionError: expected +0 to be 5 // Object.is equality\n\n- Expected\n+ Received\n\n- 5\n+ 0\n\n \u276f tests/regression.test.ts:25:45\n     23|   test.each([[1, 0], [9, 0], [10, 5], [49, 5], [50, 10]])(\n     24|     'A quantity of %i receives a bulk discount of %i percent', (quanti\u2026\n     25|       expect(bulkDiscountPercent(quantity)).toBe(expected);\n       |                                             ^\n     26|     },\n     27|   );\n\n\u23af\u23af\u23af\u23af\u23af\u23af\u23af\u23af\u23af\u23af\u23af\u23af\u23af\u23af\u23af\u23af\u23af\u23af\u23af\u23af\u23af\u23af\u23af\u23af[1/1]\u23af\n\n",
+    "restoredWith": "git restore --source=HEAD -- src/bulk.ts"
+  },
+  {
+    "id": "MF-04",
+    "startUtc": "2027-01-01T10:14:39.665909+00:00",
+    "endUtc": "2027-01-01T10:14:40.998489+00:00",
+    "command": [
+      "C:\\Program Files\\WindowsApps\\OpenAI.CodexPrimaryRuntime.v26-1130-87-0_26.1130.87.0_x64__3k8sg7r9htsxt\\dependencies\\node\\bin\\node.exe",
+      "node_modules/vitest/vitest.mjs",
+      "run",
+      "tests/regression.test.ts",
+      "--maxWorkers=1"
+    ],
+    "exit": 1,
+    "predictedFailure": "The P-100 label resolves",
+    "actualFailures": [
+      "FAIL  tests/regression.test.ts > R3 asynchronous label regression > The P-100 label resolves to the numeric price instead of a Promise string",
+      "FAIL  tests/regression.test.ts > R3 asynchronous label regression > The P-200 label uses that product price rather than a hardcoded amount",
+      "FAIL  tests/regression.test.ts > R3 asynchronous label regression > An unknown product rejects the asynchronous label request"
+    ],
+    "stdout": "\n RUN  v3.2.7 E:/Codex Chats/2026-12-09/https-omni-amit-learning-com-qualifications/work/assignment-6/qa-utils-broken-starter\n\n \u276f tests/regression.test.ts (13 tests | 3 failed) 19ms\n   \u2713 R1 coupon input regression > A lowercase SAVE10 code discounts the total by ten percent 2ms\n   \u2713 R1 coupon input regression > Surrounding spaces are ignored when looking up a coupon 0ms\n   \u2713 R1 coupon input regression > An unknown coupon throws an Error with useful diagnostic context 2ms\n   \u2713 R1 coupon input regression > WELCOME50 is clamped to zero when the total is below fifty 0ms\n   \u2713 R2 bulk discount boundary regression > A quantity of 1 receives a bulk discount of 0 percent 0ms\n   \u2713 R2 bulk discount boundary regression > A quantity of 9 receives a bulk discount of 0 percent 0ms\n   \u2713 R2 bulk discount boundary regression > A quantity of 10 receives a bulk discount of 5 percent 0ms\n   \u2713 R2 bulk discount boundary regression > A quantity of 49 receives a bulk discount of 5 percent 0ms\n   \u2713 R2 bulk discount boundary regression > A quantity of 50 receives a bulk discount of 10 percent 0ms\n   \u2713 R2 bulk discount boundary regression > A quantity below one throws a RangeError 0ms\n   \u00d7 R3 asynchronous label regression > The P-100 label resolves to the numeric price instead of a Promise string 9ms\n     \u2192 expected 'EGP [object Promise]' to be 'EGP 1299' // Object.is equality\n   \u00d7 R3 asynchronous label regression > The P-200 label uses that product price rather than a hardcoded amount 1ms\n     \u2192 expected 'EGP [object Promise]' to be 'EGP 450' // Object.is equality\n   \u00d7 R3 asynchronous label regression > An unknown product rejects the asynchronous label request 3ms\n     \u2192 promise resolved \"'EGP [object Promise]'\" instead of rejecting\n\n Test Files  1 failed (1)\n      Tests  3 failed | 10 passed (13)\n   Start at  12:14:40\n   Duration  514ms (transform 70ms, setup 0ms, collect 92ms, tests 19ms, environment 0ms, prepare 159ms)\n\n",
+    "stderr": "\n\u23af\u23af\u23af\u23af\u23af\u23af\u23af Failed Tests 3 \u23af\u23af\u23af\u23af\u23af\u23af\u23af\n\n FAIL  tests/regression.test.ts > R3 asynchronous label regression > The P-100 label resolves to the numeric price instead of a Promise string\nAssertionError: expected 'EGP [object Promise]' to be 'EGP 1299' // Object.is equality\n\nExpected: \"EGP 1299\"\nReceived: \"EGP [object Promise]\"\n\n \u276f tests/regression.test.ts:35:42\n     33| describe('R3 asynchronous label regression', () => {\n     34|   test('The P-100 label resolves to the numeric price instead of a Pro\u2026\n     35|     expect(await getPriceLabel('P-100')).toBe('EGP 1299');\n       |                                          ^\n     36|   });\n     37|   test('The P-200 label uses that product price rather than a hardcode\u2026\n\n\u23af\u23af\u23af\u23af\u23af\u23af\u23af\u23af\u23af\u23af\u23af\u23af\u23af\u23af\u23af\u23af\u23af\u23af\u23af\u23af\u23af\u23af\u23af\u23af[1/3]\u23af\n\n FAIL  tests/regression.test.ts > R3 asynchronous label regression > The P-200 label uses that product price rather than a hardcoded amount\nAssertionError: expected 'EGP [object Promise]' to be 'EGP 450' // Object.is equality\n\nExpected: \"EGP 450\"\nReceived: \"EGP [object Promise]\"\n\n \u276f tests/regression.test.ts:38:42\n     36|   });\n     37|   test('The P-200 label uses that product price rather than a hardcode\u2026\n     38|     expect(await getPriceLabel('P-200')).toBe('EGP 450');\n       |                                          ^\n     39|   });\n     40|   test('An unknown product rejects the asynchronous label request', as\u2026\n\n\u23af\u23af\u23af\u23af\u23af\u23af\u23af\u23af\u23af\u23af\u23af\u23af\u23af\u23af\u23af\u23af\u23af\u23af\u23af\u23af\u23af\u23af\u23af\u23af[2/3]\u23af\n\n FAIL  tests/regression.test.ts > R3 asynchronous label regression > An unknown product rejects the asynchronous label request\nAssertionError: promise resolved \"'EGP [object Promise]'\" instead of rejecting\n\n- Expected: \nError {\n  \"message\": \"rejected promise\",\n}\n\n+ Received: \n\"EGP [object Promise]\"\n\n \u276f tests/regression.test.ts:41:45\n     39|   });\n     40|   test('An unknown product rejects the asynchronous label request', as\u2026\n     41|     await expect(getPriceLabel('UNKNOWN-A6')).rejects.toThrow('Unknown\u2026\n       |                                             ^\n     42|   });\n     43| });\n\n\u23af\u23af\u23af\u23af\u23af\u23af\u23af\u23af\u23af\u23af\u23af\u23af\u23af\u23af\u23af\u23af\u23af\u23af\u23af\u23af\u23af\u23af\u23af\u23af[3/3]\u23af\n\n",
+    "restoredWith": "git restore --source=HEAD -- src/prices.ts"
+  },
+  {
+    "id": "MF-05",
+    "startUtc": "2027-01-01T10:14:41.054727+00:00",
+    "endUtc": "2027-01-01T10:14:42.685120+00:00",
+    "command": [
+      "C:\\Program Files\\WindowsApps\\OpenAI.CodexPrimaryRuntime.v26-1130-87-0_26.1130.87.0_x64__3k8sg7r9htsxt\\dependencies\\node\\bin\\node.exe",
+      "node_modules/vitest/vitest.mjs",
+      "run",
+      "tests/regression.test.ts",
+      "--maxWorkers=1"
+    ],
+    "exit": 1,
+    "predictedFailure": "WELCOME50 is clamped",
+    "actualFailures": [
+      "FAIL  tests/regression.test.ts > R1 coupon input regression > WELCOME50 is clamped to zero when the total is below fifty"
+    ],
+    "stdout": "\n RUN  v3.2.7 E:/Codex Chats/2026-12-09/https-omni-amit-learning-com-qualifications/work/assignment-6/qa-utils-broken-starter\n\n \u276f tests/regression.test.ts (13 tests | 1 failed) 189ms\n   \u2713 R1 coupon input regression > A lowercase SAVE10 code discounts the total by ten percent 1ms\n   \u2713 R1 coupon input regression > Surrounding spaces are ignored when looking up a coupon 0ms\n   \u2713 R1 coupon input regression > An unknown coupon throws an Error with useful diagnostic context 1ms\n   \u00d7 R1 coupon input regression > WELCOME50 is clamped to zero when the total is below fifty 9ms\n     \u2192 expected -20 to be +0 // Object.is equality\n   \u2713 R2 bulk discount boundary regression > A quantity of 1 receives a bulk discount of 0 percent 0ms\n   \u2713 R2 bulk discount boundary regression > A quantity of 9 receives a bulk discount of 0 percent 0ms\n   \u2713 R2 bulk discount boundary regression > A quantity of 10 receives a bulk discount of 5 percent 0ms\n   \u2713 R2 bulk discount boundary regression > A quantity of 49 receives a bulk discount of 5 percent 0ms\n   \u2713 R2 bulk discount boundary regression > A quantity of 50 receives a bulk discount of 10 percent 0ms\n   \u2713 R2 bulk discount boundary regression > A quantity below one throws a RangeError 0ms\n   \u2713 R3 asynchronous label regression > The P-100 label resolves to the numeric price instead of a Promise string 56ms\n   \u2713 R3 asynchronous label regression > The P-200 label uses that product price rather than a hardcoded amount 63ms\n   \u2713 R3 asynchronous label regression > An unknown product rejects the asynchronous label request 56ms\n\n Test Files  1 failed (1)\n      Tests  1 failed | 12 passed (13)\n   Start at  12:14:41\n   Duration  760ms (transform 95ms, setup 0ms, collect 117ms, tests 189ms, environment 0ms, prepare 197ms)\n\n",
+    "stderr": "\n\u23af\u23af\u23af\u23af\u23af\u23af\u23af Failed Tests 1 \u23af\u23af\u23af\u23af\u23af\u23af\u23af\n\n FAIL  tests/regression.test.ts > R1 coupon input regression > WELCOME50 is clamped to zero when the total is below fifty\nAssertionError: expected -20 to be +0 // Object.is equality\n\n- Expected\n+ Received\n\n- 0\n+ -20\n\n \u276f tests/regression.test.ts:18:42\n     16|   });\n     17|   test('WELCOME50 is clamped to zero when the total is below fifty', (\u2026\n     18|     expect(applyCoupon(30, 'WELCOME50')).toBe(0);\n       |                                          ^\n     19|   });\n     20| });\n\n\u23af\u23af\u23af\u23af\u23af\u23af\u23af\u23af\u23af\u23af\u23af\u23af\u23af\u23af\u23af\u23af\u23af\u23af\u23af\u23af\u23af\u23af\u23af\u23af[1/1]\u23af\n\n",
+    "restoredWith": "git restore --source=HEAD -- src/coupons.ts"
+  },
+  {
+    "id": "restored-full-suite",
+    "command": [
+      "C:\\Program Files\\WindowsApps\\OpenAI.CodexPrimaryRuntime.v26-1130-87-0_26.1130.87.0_x64__3k8sg7r9htsxt\\dependencies\\node\\bin\\node.exe",
+      "node_modules/vitest/vitest.mjs",
+      "run",
+      "--maxWorkers=1"
+    ],
+    "exit": 0,
+    "stdout": "\n RUN  v3.2.7 E:/Codex Chats/2026-12-09/https-omni-amit-learning-com-qualifications/work/assignment-6/qa-utils-broken-starter\n\n \u2713 tests/regression.test.ts (13 tests) 157ms\n \u2713 tests/prices.test.ts (2 tests) 109ms\n \u2713 tests/bulk.test.ts (3 tests) 3ms\n \u2713 tests/coupons.test.ts (3 tests) 3ms\n\n Test Files  4 passed (4)\n      Tests  21 passed (21)\n   Start at  12:14:43\n   Duration  1.94s (transform 92ms, setup 0ms, collect 182ms, tests 273ms, environment 1ms, prepare 610ms)\n\n",
+    "stderr": "",
+    "endUtc": "2027-01-01T10:14:45.615949+00:00"
+  }
+]
