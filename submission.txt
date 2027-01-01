@@ -1,5 +1,6 @@
 INCOMPLETE - actual review and merge pending
 Repository URL: https://github.com/MahmodHelal/amit-assignment-6-qa-utils
-Reviewed and merged PR URL: not available yet
+Pull request URL: https://github.com/MahmodHelal/amit-assignment-6-qa-utils/pull/1
+PR state: open, not reviewed by another person, not merged
 VS Code debugger evidence: collected; see evidence/vscode-coupon-expanded.png
 No human review, merge or LMS submission is claimed.
