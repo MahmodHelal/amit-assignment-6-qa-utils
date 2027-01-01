@@ -1,0 +1,40 @@
+{
+  "savedBeforeRunsUtc": "2027-01-01T10:14:33.012101+00:00",
+  "mutations": [
+    {
+      "id": "MF-01",
+      "file": "src/coupons.ts",
+      "original": "code.trim().toUpperCase()",
+      "fault": "code.toUpperCase()",
+      "predictedFailure": "Surrounding spaces are ignored"
+    },
+    {
+      "id": "MF-02",
+      "file": "src/coupons.ts",
+      "original": "code.trim().toUpperCase()",
+      "fault": "code.trim()",
+      "predictedFailure": "A lowercase SAVE10 code"
+    },
+    {
+      "id": "MF-03",
+      "file": "src/bulk.ts",
+      "original": "quantity >= 10",
+      "fault": "quantity > 10",
+      "predictedFailure": "A quantity of 10 receives"
+    },
+    {
+      "id": "MF-04",
+      "file": "src/prices.ts",
+      "original": "await fetchPrice(productId)",
+      "fault": "fetchPrice(productId)",
+      "predictedFailure": "The P-100 label resolves"
+    },
+    {
+      "id": "MF-05",
+      "file": "src/coupons.ts",
+      "original": "Math.max(0, total - coupon.value)",
+      "fault": "total - coupon.value",
+      "predictedFailure": "WELCOME50 is clamped"
+    }
+  ]
+}
