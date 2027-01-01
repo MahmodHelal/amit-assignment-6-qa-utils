@@ -1,5 +1,5 @@
-INCOMPLETE LOCAL DRAFT
-Repository URL: not created
-Reviewed and merged PR URL: not available
-Required VS Code debugger evidence: not collected
-No GitHub push, review, merge or LMS submission is claimed.
+INCOMPLETE - actual review and merge pending
+Repository URL: not created yet
+Reviewed and merged PR URL: not available yet
+VS Code debugger evidence: collected; see evidence/vscode-coupon-expanded.png
+No GitHub push, human review, merge or LMS submission is claimed.

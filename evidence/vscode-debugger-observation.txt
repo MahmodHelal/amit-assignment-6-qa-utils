@@ -1,0 +1,10 @@
+Observed UTC: 2027-01-01T10:12:37.478Z
+Actual VS Code accessibility excerpt at breakpoint:
+													2485 tree item (selectable) code, value 'save10' ID: list_id_11_1
+													2488 tree item (selectable) coupon, value {kind: 'percent', value: 10} ID: list_id_11_2
+													2561 tree item (selectable) kind, value 'percent' ID: list_id_11_3
+													2564 tree item (selectable) value, value 10 ID: list_id_11_4
+													2491 tree item (selectable) normalizedCode, value 'SAVE10' ID: list_id_11_3
+													2497 tree item (selectable) total, value 1000 ID: list_id_11_5
+													2380 data item (row) (selectable) Session demo.ts [37312] « Assignment 6: inspect coupon normalization Paused on breakpoint ID: list_id_13_0
+													2456 data item (row) (selectable) Stack Frame applyCoupon, line 16, src/coupons.ts ID: list_id_13_1
